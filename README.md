@@ -4,7 +4,7 @@ A small Unity component pool with a hard total cap, idempotent release, and expl
 
 ## Install
 
-- Add from url `https://github.com/Julianne-Natalie-Stingray/Pooling.git`.
+- Add from url `https://github.com/Julianne-Natalie-Stingray/UnityEngine-Custom-Pooling.git`.
 - No dependencies.
 
 ## Use
